@@ -23,6 +23,7 @@
 <a href="https://www.hackerrank.com/dhudukalathapas1" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="dhudukalathapas1" height="30" width="40" /></a>
 <a href="https://codeforces.com/profile/thapaswini09" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codeforces.svg" alt="thapaswini09" height="30" width="40" /></a>
 <a href="https://www.leetcode.com/thapaswini__03" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="thapaswini__03" height="30" width="40" /></a>
+<a href="https://auth.geeksforgeeks.org/user/dhudukalattzfd" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="dhudukalattzfd" height="30" width="40" /></a>
 </p>
 
 <h3 align="left">Languages and Tools:</h3>
